@@ -1,0 +1,15 @@
+{
+  "room": {
+    "single": { "label": "Single sharing", "fee": 60000 },
+    "double": { "label": "Double sharing", "fee": 45000 },
+    "triple": { "label": "Triple sharing", "fee": 35000 }
+  },
+  "mess": {
+    "veg": { "label": "Vegetarian", "fee": 20000 },
+    "nonveg": { "label": "Non-vegetarian", "fee": 25000 },
+    "none": { "label": "Without mess", "fee": 0 }
+  },
+  "facility": {
+    "laundry": { "label": "Laundry", "fee": 3000 }
+  }
+}
